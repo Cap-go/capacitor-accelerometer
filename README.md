@@ -115,8 +115,6 @@ Then call `requestPermissions()` (or start measurement updates) to trigger the s
 
 No additional configuration is required. Android does not expose a dedicated runtime permission for raw accelerometer access on supported devices.
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -131,6 +129,8 @@ If you only need one isolated capability from this plugin without the full featu
 - [`@capgo/capacitor-compass`](https://github.com/Cap-go/capacitor-compass) ([docs](https://capgo.app/docs/plugins/compass/)) — Magnetic and true compass heading plus calibration accuracy monitoring. Orientation sensor sibling to `capacitor-accelerometer`.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
