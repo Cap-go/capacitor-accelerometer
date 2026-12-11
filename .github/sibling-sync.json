@@ -1,0 +1,18 @@
+{
+  "selfRepo": "Cap-go/capacitor-accelerometer",
+  "selfPlugin": "@capgo/capacitor-accelerometer",
+  "peers": [
+    {
+      "peerRepo": "Cap-go/capacitor-shake",
+      "peerBranch": "main",
+      "peerPlugin": "@capgo/capacitor-shake",
+      "role": "parent",
+      "sharedScope": [
+        "Accelerometer motion sensing and threshold detection"
+      ],
+      "outOfScope": [],
+      "lastReviewedPeerSha": "3de64628a6717d673266f6f2a34ce69b653400b6",
+      "recordedAt": "2026-12-11T12:00:00.000Z"
+    }
+  ]
+}

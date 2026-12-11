@@ -117,6 +117,21 @@ No additional configuration is required. Android does not expose a dedicated run
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Looking for a smaller, single-purpose plugin?
+
+If you only need one isolated capability from this plugin without the full feature set:
+
+- [`@capgo/capacitor-shake`](https://github.com/Cap-go/capacitor-shake) ([docs](https://capgo.app/docs/plugins/shake/)) — Focused alternative if you only need Detecting physical device shake gestures derived from the accelerometer. Zero-math, event-only shake gesture detector (`shake` listener) when you don't need raw 3-axis accelerometer streams.
+
+### Complementary Capgo plugins
+
+- [`@capgo/capacitor-compass`](https://github.com/Cap-go/capacitor-compass) ([docs](https://capgo.app/docs/plugins/compass/)) — Magnetic and true compass heading plus calibration accuracy monitoring. Orientation sensor sibling to `capacitor-accelerometer`.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`getMeasurement()`](#getmeasurement)
