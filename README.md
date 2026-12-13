@@ -127,7 +127,6 @@ If you only need one isolated capability from this plugin without the full featu
 ### Complementary Capgo plugins
 
 - [`@capgo/capacitor-compass`](https://github.com/Cap-go/capacitor-compass) ([docs](https://capgo.app/docs/plugins/compass/)) — Magnetic and true compass heading plus calibration accuracy monitoring. Orientation sensor sibling to `capacitor-accelerometer`.
-
 <!-- capgo-related-plugins:end -->
 
 ## API
